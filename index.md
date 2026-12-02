@@ -54,7 +54,7 @@ Rooms focadas em fundamentos e técnicas específicas de pentest, desde conceito
 
 | Room | Dificuldade | Técnica Principal |
 |---|---|---|
-| [Site da Empresa](thm/site-da-empresa.md) | Médio | — |
+| [Site da Empresa](https://github.com/dionisiofrancisco/dionisiofrancisco.github.io/blob/main/Corp-Website-(Romance-and-Co)-2026.md) | Médio | — |
 | [Oh My WebServer](thm/oh-my-webserver.md) | Médio | — |
 | [Casamenteiro do Cupido](thm/casamenteiro-do-cupido.md) | Fácil | — |
 | [FALHA](thm/falha.md) | Fácil | — |
