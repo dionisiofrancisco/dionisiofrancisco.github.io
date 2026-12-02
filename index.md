@@ -1,6 +1,6 @@
 # 👋 Dionísio Francisco
 
-### Offensive Security Enthusiast | Penetration Testing | Bug Bounty |Software Engineer|
+### Offensive Security Enthusiast | Software Engineer | Penetration Testing | Bug Bounty
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dionísio-domingos-francisco-a4894121b)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/dionisiofrancisco)
@@ -12,9 +12,9 @@
 
 ## 🙋 Sobre mim
 
-Entusiasta de cibersegurança ofensiva, com foco em pentest web e infraestrutura. Documento aqui minha jornada prática em plataformas de treinamento — não apenas o "como" resolvi cada desafio, mas o raciocínio técnico por trás de cada exploração.
+Entusiasta de cibersegurança ofensiva e desenvolvedor de software, com foco em pentest web, infraestrutura e back-end em Python. Documento aqui minha jornada prática em plataformas de treinamento — não apenas o "como" resolvi cada desafio, mas o raciocínio técnico por trás de cada exploração.
 
-**Áreas de interesse:** Web Application Security · Network Pentesting · Privilege Escalation · Bug Bounty
+**Áreas de interesse:** Web Application Security · Network Pentesting · Privilege Escalation · Bug Bounty · Back-end Development (Python)
 
 ---
 
@@ -33,67 +33,4 @@ Resolução de máquinas vulneráveis simulando ambientes corporativos reais, co
 | [Preignition](htb/preignition.md) | Muito Fácil | Nginx misconfiguration |
 | [Mongod](htb/mongod.md) | Muito Fácil | MongoDB sem autenticação |
 | [Synced](htb/synced.md) | Muito Fácil | Rsync misconfiguration |
-| [Appointment](htb/appointment.md) | Muito Fácil | SQL Injection básico |
-| [Sequel](htb/sequel.md) | Muito Fácil | MySQL sem autenticação |
-| [Crocodile](htb/crocodile.md) | Muito Fácil | FTP anônimo + credenciais expostas |
-| [Responder](htb/responder.md) | Muito Fácil | LLMNR Poisoning |
-| [Three](htb/three.md) | Muito Fácil | Enumeração de S3 buckets |
-| [Funnel](htb/funnel.md) | Muito Fácil | PostgreSQL + chave SSH |
-| [Bike](htb/bike.md) | Muito Fácil | SSTI (Server-Side Template Injection) |
-| [Ignition](htb/ignition.md) | Muito Fácil | Credenciais Magento expostas |
-| [Pennyworth](htb/pennyworth.md) | Muito Fácil | Jenkins RCE |
-| [Vaccine](htb/vaccine.md) | Muito Fácil | FTP + quebra de senha ZIP |
-| [Oopsie](htb/oopsie.md) | Muito Fácil | IDOR + privesc via GTFOBins |
-| [Archetype](htb/archetype.md) | Muito Fácil | MSSQL + xp_cmdshell |
-
----
-
-## 🧪 TryHackMe
-
-Rooms focadas em fundamentos e técnicas específicas de pentest, desde conceitos introdutórios até cenários avançados de exploração.
-
-| Room | Dificuldade | Técnica Principal |
-|---|---|---|
-| [Site da Empresa](thm/site-da-empresa.md) | Médio | — |
-| [Oh My WebServer](thm/oh-my-webserver.md) | Médio | — |
-| [Casamenteiro do Cupido](thm/casamenteiro-do-cupido.md) | Fácil | — |
-| [FALHA](thm/falha.md) | Fácil | — |
-| [Livraria](thm/livraria.md) | Médio | — |
-
----
-
-## 🕸️ PortSwigger Web Security Academy
-
-Laboratórios práticos de segurança de aplicações web, organizados por categoria de vulnerabilidade.
-
-- [SQL Injection](portswigger/sql-injection.md)
-- [Authentication](portswigger/authentication.md)
-- [Path Traversal](portswigger/path-traversal.md)
-- [Command Injection](portswigger/command-injection.md)
-- [Business Logic Vulnerabilities](portswigger/business-logic-vulnerabilities.md)
-- [Information Disclosure](portswigger/information-disclosure.md)
-- [Access Control](portswigger/access-control.md)
-- [File Upload Vulnerabilities](portswigger/file-upload-vulnerabilities.md)
-- [Race Conditions](portswigger/race-conditions.md)
-- [Server-Side Request Forgery (SSRF)](portswigger/ssrf.md)
-- [XXE Injection](portswigger/xxe-injection.md)
-- [NoSQL Injection](portswigger/nosql-injection.md)
-- [API Testing](portswigger/api-testing.md)
-- [Web Cache Deception](portswigger/web-cache-deception.md)
-
----
-
-## 🛠️ Ferramentas e técnicas
-
-`Metasploit Framework` · `Nmap` · `Burp Suite` · `SQLMap` · `Hydra` · `John the Ripper` · `Gobuster` · `Linux Privilege Escalation` · `Windows Privilege Escalation`
-
----
-
-## 📫 Contato
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/dionísio-domingos-francisco-a4894121b)
-- 💻 [GitHub](https://github.com/dionisiofrancisco)
-- 🎯 [Hack The Box](https://app.hackthebox.com/users/2504871)
-- 🧪 [TryHackMe](https://tryhackme.com/p/HakunaMatata0209)
-- 🐛 [HackerOne](https://hackerone.com/hakunamatata07)
-- 
+| [Appointment](htb/appointment.md) |
