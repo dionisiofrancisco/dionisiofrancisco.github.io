@@ -1,6 +1,6 @@
 # 👋 Dionísio Francisco
 
-### Offensive Security Enthusiast | Penetration Testing | Bug Bounty
+### Offensive Security Enthusiast | Penetration Testing | Bug Bounty |Software Engineer|
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dionísio-domingos-francisco-a4894121b)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/dionisiofrancisco)
@@ -96,3 +96,4 @@ Laboratórios práticos de segurança de aplicações web, organizados por categ
 - 🎯 [Hack The Box](https://app.hackthebox.com/users/2504871)
 - 🧪 [TryHackMe](https://tryhackme.com/p/HakunaMatata0209)
 - 🐛 [HackerOne](https://hackerone.com/hakunamatata07)
+- 
